@@ -18,7 +18,7 @@ import "unsafe"
 
 func main() {
 	//C.SayHello("Arnold");
-	msg := C.CString("Fooobar\n");
+	msg := C.CString("Fooobar 123\n");
 	defer C.free(unsafe.Pointer(msg));
 	C.SayHello(msg);
 }
